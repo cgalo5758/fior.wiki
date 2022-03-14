@@ -1,5 +1,7 @@
 # Welcome to the file-organizer docs!
 
+**NOTE:** I probably won't touch this repo until mid April 2022, just fyi.
+
 ## Roadmap to version 0.1.0
 
 Am currently brainstorming what I need from file-organizer. Here are some things that come to mind:
